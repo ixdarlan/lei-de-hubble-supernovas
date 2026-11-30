@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Hubble.Cli/Hubble.Cli.csproj" />
+    <Project Path="src/Hubble/Hubble.csproj" />
+  </Folder>
+  <Folder Name="/testes/">
+    <Project Path="testes/Hubble.Testes/Hubble.Testes.csproj" />
+  </Folder>
+</Solution>

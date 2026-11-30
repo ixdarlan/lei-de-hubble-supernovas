@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- Não pode ser "hubble": no Windows colidiria com Hubble.dll, a biblioteca. -->
+    <AssemblyName>hubble-cli</AssemblyName>
+    <RootNamespace>Hubble.Cli</RootNamespace>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Hubble\Hubble.csproj" />
+  </ItemGroup>
+
+</Project>

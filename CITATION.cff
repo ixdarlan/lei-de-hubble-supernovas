@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "Se usar este trabalho, cite-o como abaixo."
+type: software
+title: "A expansão do universo medida com supernovas"
+abstract: >-
+  Análise das 1.701 medições de supernovas do tipo Ia do catálogo Pantheon+
+  (com distâncias calibradas pelo SH0ES): a constante de Hubble pela lei de
+  Hubble, a aceleração da expansão comparando universos com e sem energia
+  escura, a idade do universo e a época em que a expansão passou a acelerar.
+authors:
+  - family-names: Alencar
+    given-names: Darlan
+repository-code: "https://github.com/ixdarlan/lei-de-hubble-supernovas"
+license:
+  - MIT
+  - CC-BY-4.0
+version: 0.2.0
+keywords:
+  - cosmologia
+  - lei de Hubble
+  - constante de Hubble
+  - supernovas
+  - energia escura
+  - Pantheon+
+  - ciência de dados
+references:
+  - type: article
+    title: "The Pantheon+ Analysis: The Full Data Set and Light-curve Release"
+    authors:
+      - family-names: Scolnic
+        given-names: Dan
+    journal: "The Astrophysical Journal"
+    volume: 938
+    year: 2022
+    doi: 10.3847/1538-4357/ac8b7a
+  - type: article
+    title: "The Pantheon+ Analysis: Cosmological Constraints"
+    authors:
+      - family-names: Brout
+        given-names: Dillon
+    journal: "The Astrophysical Journal"
+    volume: 938
+    year: 2022
+    doi: 10.3847/1538-4357/ac8e04

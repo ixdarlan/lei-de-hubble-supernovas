@@ -1,0 +1,12 @@
+{
+  "descricao": "Cópia congelada dos dados usados na análise. O SHA-256 dos .gz é o do conteúdo descomprimido.",
+  "arquivos": {
+    "PantheonPlusSH0ES.dat.gz": {
+      "fonte": "Pantheon+SH0ES (Scolnic et al. 2022; Brout et al. 2022), github.com/PantheonPlusSH0ES/DataRelease",
+      "baixado_em": "2026-11-30T01:13:20Z",
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/c447f0fea703fcd0fff57de5000947b5ca81286b/Pantheon%2B_Data/4_DISTANCES_AND_COVAR/Pantheon%2BSH0ES.dat",
+      "linhas": 1701,
+      "sha256": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8"
+    }
+  }
+}
